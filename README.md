@@ -1,0 +1,2 @@
+# btuutat-kanban
+Kanban Sistemi
